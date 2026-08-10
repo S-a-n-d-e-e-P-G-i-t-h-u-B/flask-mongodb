@@ -1,0 +1,42 @@
+[
+    {
+        "1": "one",
+        "11": "eleven"
+    },
+    {
+        "2": "two",
+        "22": "twenty-two"
+    },
+    {
+        "3": "three",
+        "33": "thirty-three"
+    },
+    {
+        "4": "four",
+        "44": "fourty-four"
+    },
+    {
+        "5": "five",
+        "55": "fifty-five"
+    },
+    {
+        "6": "six",
+        "66": "sixty-six"
+    },
+    {
+        "7": "seven",
+        "77": "seventy-seven"
+    },
+    {
+        "8": "eight",
+        "88": "eighty-eight"
+    },
+    {
+        "9": "nine",
+        "99": "ninty-nine"
+    },
+    {
+        "10": "ten",
+        "100": "hundred"
+    }
+]
